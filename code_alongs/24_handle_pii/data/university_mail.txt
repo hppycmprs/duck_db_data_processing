@@ -1,0 +1,11 @@
+My name is Maria Elena Gonzalez, born on March 14, 2004. I am applying for the Bachelor of Science in Computer Science program for the Fall 2027 intake.
+Please find my details below:
+
+Address: 482 Maple Street, Apt 3B, Springfield, IL 62704
+Phone: +1 (217) 555-0183
+Email: maria.gonzalez@example.com
+National ID / SSN: 123-45-6789
+Passport No.: X12345678
+Previous School: Springfield High School (GPA: 3.8)
+
+I have attached my transcripts, passport copy, and recommendation letters. Thank you for considering my application.
