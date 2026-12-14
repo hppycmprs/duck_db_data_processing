@@ -1,0 +1,11 @@
+Hi team,
+
+My name is <PERSON> and I placed an order on March 14th that never arrived.
+You can reach me at <EMAIL_ADDRESS> or on my mobile, <PHONE_NUMBER>.
+The shipping address is <LOCATION>, <LOCATION>, <LOCATION>.
+
+I paid with my <CARD_BRAND> ending in <CREDIT_CARD_ENDING> (full number <CREDIT_CARD>, exp <DATE_TIME>).
+Please issue a refund or resend the package.
+
+Thanks,
+<PERSON>
