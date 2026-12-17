@@ -1,0 +1,13 @@
+department,gender,employees,avg_annual_salary,median_annual_salary
+Finance,Female,14,754543.0,697200.0
+Finance,Male,13,695354.0,748800.0
+HR,Female,7,606514.0,596400.0
+HR,Male,7,641829.0,634800.0
+IT,Female,38,829232.0,828000.0
+IT,Male,37,807762.0,819600.0
+Management,Female,10,955920.0,946800.0
+Management,Male,10,908760.0,902400.0
+Marketing,Female,8,645750.0,639600.0
+Marketing,Male,8,591450.0,589800.0
+Sales,Female,21,705657.0,661200.0
+Sales,Male,27,698800.0,722400.0

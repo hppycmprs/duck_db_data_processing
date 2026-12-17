@@ -38,3 +38,5 @@ for result in analysis_results:
 anonymizer_results = anonymizer.anonymize(text=mail_sv, analyzer_results=conv_res_gli_to_pres)
 
 print(anonymizer_results.text)
+
+#Path("masked_data/masked_mail_sv_gliner.txt").write_text(anonymizer_results.text, encoding="utf-8")

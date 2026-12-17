@@ -1,0 +1,14 @@
+PATIENT NOTE - CONFIDENTIAL
+
+Patient: <patient name>
+DOB: <date of birth>
+SSN: <social security number>
+MRN: <medical record number>
+Phone: <phone number>
+Address: <address>
+
+Visit date: <visit date>
+<physician name> examined <patient name> for persistent chest pain.
+History of hypertension, prescribed Lisinopril 10mg.
+Insurance: <insurance company> policy <insurance number>.
+Follow-up scheduled with <physician name> at <hospital name>.

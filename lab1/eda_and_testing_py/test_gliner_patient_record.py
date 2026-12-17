@@ -32,9 +32,11 @@ analysis_results = model.predict_entities(
 conv_res_gli_to_pres = [] # creating empty list in which to store the converted results
 
 for result in analysis_results:
-    entity = RecognizerResult(entity_type=result["label"], start=result["start"], end=result["end"], score=result["score"]) # creating an instance of RecognizerResult where we convert results from GLiNER to Presidio
+    entity = RecognizerResult(entity_type=result["label"], start=result["start"], end=result["end"], score=result["score"]) # Converts GLiNER dictionaries into Presidio RecognizerResult objects.
     conv_res_gli_to_pres.append(entity)
 
 anonymizer_results = anonymizer.anonymize(text=pat_rec, analyzer_results=conv_res_gli_to_pres)
 
 print(anonymizer_results.text)
+
+#Path("masked_data/masked_pat_rec_gliner.txt").write_text(anonymizer_results.text, encoding="utf-8")

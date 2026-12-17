@@ -20,5 +20,5 @@ print(anonymizer_results.text)
 fully_masked_mail2 = anonymizer_results.text.replace("742 Evergreen Terrace", "<LOCATION>").replace("IL 62704", "<LOCATION>").replace("Visa", "<CARD_BRAND>").replace("4242", "<CREDIT_CARD_ENDING>")
 print(fully_masked_mail2)
 
-with open("masked_data/masked_mail2.txt", "w", encoding="utf-8") as f_write:
-    f_write.write(fully_masked_mail2)
+#with open("masked_data/masked_mail_en_pres.txt", "w", encoding="utf-8") as f_write:
+#    f_write.write(fully_masked_mail2)

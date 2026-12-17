@@ -1,0 +1,15 @@
+text = """
+Kundärende <ärendenummer>
+
+Hej! Mitt namn är <person> och jag bor på <gatuadress>.
+Jag kontaktar er angående min faktura. Mitt personnummer är <personnummer> och
+mitt telefonnummer är <telefonnummer>. Ni kan också nå mig via e-post på
+<e-postadress>.
+
+Betalningen drogs från mitt kort <kortnummer> (giltigt t.o.m. <kortets utgångsdatum>)
+den 3 november, men jag har inte fått någon bekräftelse. Min kollega
+<person>, som arbetar på <företag> i <stad>, rekommenderade er tjänst.
+
+Med vänlig hälsning,
+<person>
+"""

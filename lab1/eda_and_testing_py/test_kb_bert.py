@@ -1,7 +1,6 @@
 from transformers import pipeline
 import pandas as pd
 import duckdb
-import polars
 from pathlib import Path
 import regex as re
 
@@ -24,7 +23,7 @@ for result in analyse_results:
 
 
 
-# Started trying to combine results from KB-Bert with regex until we found GLiNER
+# Started trying to combine results from KB-Bert with regex until I found GLiNER
 
 # mail3_regex_results = re.finditer(r"(?<!\d)(\d{2})?\d{6}[-+]?\d{4}(?!\d)", mail3)
 
